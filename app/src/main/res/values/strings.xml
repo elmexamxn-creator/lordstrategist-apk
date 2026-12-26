@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">LordStrategist</string>
+    <string name="hero_title">Million Lords Fight Calculator</string>
+    <string name="hero_description">Prepare for battle with confidence. Simulate troop matchups, optimize your army composition, and predict the outcome of fights before you strike. Victory begins with smart planning.</string>
+
+    <!-- Navigation & Header -->
+    <string name="nav_tools">Tools</string>
+    <string name="nav_gift_code">Gift Code</string>
+    <string name="nav_game">Game</string>
+    <string name="nav_discord_bot">Discord Notifications</string>
+    <string name="tab_fight">Fight</string>
+    <string name="tab_level_up">Level Up</string>
+    <string name="tab_enemy">Enemy Troops</string>
+    <string name="cd_logo_lst">LordStrategist logo</string>
+    <string name="cd_language_selector">Select language</string>
+    <string name="cd_info_flip">Toggle tips for %1$s</string>
+    <string name="cd_discord">Join Discord server</string>
+    <string name="cd_banner_level_up">Level Up banner artwork</string>
+    <string name="cd_banner_fight">Fight banner artwork</string>
+    <string name="cd_banner_enemy">Enemy Troops banner artwork</string>
+    <string name="cd_starfield_bg">Starfield cosmic background</string>
+    <string name="cd_external_links">More links</string>
+    <string name="cd_swap_values">Attacker and Defender columns</string>
+
+    <!-- Language names -->
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_de">Deutsch</string>
+    <string name="lang_tr">Türkçe</string>
+
+    <!-- Card 1: Level Up -->
+    <string name="card_level_up_title">Level Up</string>
+    <string name="label_current_level">Current level</string>
+    <string name="label_your_league">Your league</string>
+    <string name="section_result">Result</string>
+    <string name="section_tips">Tips</string>
+    <string name="label_troop_won_next">Troop won to the next level</string>
+    <string name="label_total_troop_won">Troop won from level 1 to the current level</string>
+    <string name="label_vp_won_next">VP won to the next level</string>
+    <string name="label_necessary_exp">Necessary experience for the next level</string>
+    <string name="tips_level_up">Your level is one of the key factors in your success during a season. It provides a significant portion of your troops, as well as skill points to maximize your bonuses. To put it simply, your goal is to level up as much as possible. Do everything you can to gain maximum experience points while losing as few troops as possible.</string>
+
+    <!-- Leagues -->
+    <string name="league_bronze">Bronze</string>
+    <string name="league_silver">Silver</string>
+    <string name="league_gold">Gold</string>
+    <string name="league_platinum">Platinum</string>
+    <string name="league_diamond">Diamond</string>
+    <string name="league_legend">Legend</string>
+
+    <!-- Card 2: Fight -->
+    <string name="card_fight_title">Fight</string>
+    <string name="col_attacker">Attacker</string>
+    <string name="col_defender">Defender</string>
+    <string name="label_num_troops">Number of troops</string>
+    <string name="label_survivability">Fearless / Bravery</string>
+    <string name="label_percentage">Warrior / Guardian</string>
+    <string name="label_gold_gain_pct">Scavenger / Recycler</string>
+    <string name="label_target_city_level">Target city level</string>
+    <string name="label_winner_is">The winner is</string>
+    <string name="label_troops_lost">Total troops lost</string>
+    <string name="label_perm_troops_lost">Total troops permanently lost</string>
+    <string name="label_total_gold_gain">Total gold gain</string>
+    <string name="hint_percent_range">0–90%</string>
+    <string name="tips_fight">The core principle of the game is simply to fight other players. It can be difficult to know whether a battle is worth engaging in. This tool helps you determine if a fight is more beneficial for you or your opponent. Don\'t forget to consider experience points, as depending on your goal, they can be essential.</string>
+    <string name="error_invalid_range">Check inputs: survivability must be 0–90 and all values ≥ 0.</string>
+
+    <!-- Card 3: Enemy Troops -->
+    <string name="card_enemy_title">Enemy Troops</string>
+    <string name="label_vp_enemy">Number of VP enemy</string>
+    <string name="label_cities_enemy">Number of cities enemy</string>
+    <string name="label_avg_city_level">Average level of cities</string>
+    <string name="label_result_enemy_troops">Number of troops enemy</string>
+    <string name="label_result_vp">Number of VP</string>
+    <string name="link_vp_per_troops">VP per troops →</string>
+    <string name="link_estimate_enemy">← Estimate enemy troops</string>
+    <string name="tips_enemy">Knowing that you must fight regularly while playing, it is very important to have an idea of the number of troops your enemy has to avoid being caught off guard! Be careful, this tool only provides an approximation based on the data you input, and there is a margin of error to keep in mind unless the opposing player has all their cities at the same level. The more cities of different levels they have, the greater the margin of error will be. Choose the average level of these cities wisely to ensure the best possible estimation. P.S. You can find out the number of cities by clicking on their profile.</string>
+
+    <!-- Footer -->
+    <string name="footer_privacy">Privacy Policy</string>
+    <string name="footer_terms">Terms of use</string>
+    <string name="footer_patch">Patch Note</string>
+    <string name="footer_copyright">© 2025-2026 LordStrategist.com. All rights reserved. LordStrategist.com is an independent fansite and is not endorsed by, directly affiliated with, or representing any game studio or publisher. All game names, trademarks, and images are the property of their respective owners. Some assets may be used under content creator programs or with permission where applicable.</string>
+    <string name="value_nan">NaN</string>
+    <string name="value_zero">0</string>
+    <string name="action_back_to_calc">Back to calculator</string>
+    <string name="action_show_tips">Show tips</string>
+    <string name="action_reset_card">Reset</string>
+    <string name="label_external_links">LordStrategist Links</string>
+    <string name="label_languages">Language Edition (Web)</string>
+    <string name="label_close">Close</string>
+    <string name="label_battle_summary">Loss &amp; Power Ratio</string>
+    <string name="cd_reset_card">Reset calculator values</string>
+</resources>

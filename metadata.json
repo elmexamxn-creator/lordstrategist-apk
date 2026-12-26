@@ -1,0 +1,6 @@
+{
+  "name": "LordStrategist",
+  "description": "Million Lords Fight Calculator: simulate battles, track level-up rewards, and estimate enemy troops offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
